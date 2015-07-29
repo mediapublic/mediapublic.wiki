@@ -6,4 +6,8 @@ Meaningful things to differentiate at the station level: people, podcasts, thing
 
 [Station page](http://sandbox.mycodespace.net/station/wxxi) prototype from Tim.
 
+Refining interaction hook to determine what new things stations have posted: Here's my station and I'm going to share things. That's not every podcast or recording. That's "I did this really cool thing" or "This is really important to social media."
+
+
+
 
