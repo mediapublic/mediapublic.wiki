@@ -12,4 +12,4 @@ FOR NEWSLETTER: Which smaller subset of the world are we saving in this sprint? 
 
 Tell the audience: What do we want to learn?
 
-Make station page that stations can post to, people and audio.
+MVP: Make station page that stations can post to, people and audio.
