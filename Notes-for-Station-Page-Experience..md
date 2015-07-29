@@ -11,3 +11,5 @@ Refining interaction hook to determine what new things stations have posted: Her
 FOR NEWSLETTER: Which smaller subset of the world are we saving in this sprint? What are our goals for this sprint? Let's show them sketches of pages and workflows. 
 
 Tell the audience: What do we want to learn?
+
+Make station page that stations can post to, people and audio.
