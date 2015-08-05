@@ -1,0 +1,2 @@
+###REST End Point - /organizations
+
