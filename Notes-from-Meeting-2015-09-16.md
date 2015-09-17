@@ -1,3 +1,5 @@
+[Meeting recording](https://plus.google.com/u/0/events/ci3n637q4f176r1hav81vbaq5i0)
+
 **Tasks:**
 
 - Ryan and TD to talk offline about opening tickets.
